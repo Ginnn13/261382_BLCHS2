@@ -13,6 +13,17 @@
 						"type": "uint256"
 					}
 				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_edad",
+						"type": "uint256"
+					}
+				],
 				"name": "cambiarEdad",
 				"outputs": [],
 				"stateMutability": "nonpayable",
@@ -73,11 +84,11 @@
 	},
 	"sources": {
 		"contracts/5_VariableSimples.sol": {
-			"keccak256": "0xb1a8661054cfcfcb4f25a5e5a260dd16ed3a07686de87309a51293c1ca3479d7",
+			"keccak256": "0x47bdeef9e449c8dcfe123dfed538eb8795cbeb8fec03be5f0347d1a271298c07",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://b7691d88a52d309cddc55f300b84ac3706c2a8db101c732e0d40c4a92e0eba06",
-				"dweb:/ipfs/QmSgXEiFjSWQMhyZK2VN31NqKr5mpcpQnL92fP7kAa6zFU"
+				"bzz-raw://c76d07315e53db031a4df528a1bc8fee76b7d285388870c9e55d73d6189ad652",
+				"dweb:/ipfs/Qmf8USUn8JGzuXpGrZs9feHFswQsLADiiuUaAM2oHPp9YT"
 			]
 		}
 	},
