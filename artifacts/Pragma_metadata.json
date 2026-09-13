@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/4_Pragma.sol": "Pragma"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/4_Pragma.sol": {
+			"keccak256": "0x0d3163c234094bd9704ed0f0cc436f1f01196a33b8c08094114e681c750c3447",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://cd744827202a7d155655b1ca721f9ad557bd89f78940bea9e839c62ccad988a7",
+				"dweb:/ipfs/QmcakUCes1j2PdZcpiUPSbFaQRiguHKDqCQdpBbg8g249V"
+			]
+		}
+	},
+	"version": 1
+}
