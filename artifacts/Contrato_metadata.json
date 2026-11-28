@@ -1,0 +1,90 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "valorAnterior",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "valorNuevo",
+						"type": "uint256"
+					}
+				],
+				"name": "ValorCambiado",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "getValor",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_nuevoValor",
+						"type": "uint256"
+					}
+				],
+				"name": "setValor",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/6_Contrato.sol": "Contrato"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/6_Contrato.sol": {
+			"keccak256": "0x2be092765007f8106ac0c81e8fad02ef258619736a616185adac763ef870695f",
+			"urls": [
+				"bzz-raw://b6174a76700972bd2da9068fcb1faeb03a435c36fa3b2350e603842fc8c5cfd0",
+				"dweb:/ipfs/Qme1Sj82ognY6xDXtki37PqiVe4RFjbrS6Zvz3CJUAvEVd"
+			]
+		}
+	},
+	"version": 1
+}
