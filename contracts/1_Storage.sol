@@ -2,16 +2,14 @@
 
 pragma solidity >=0.8.2 <0.9.0;
 
-/* 
-    Primer Comentario
-    GJGV
- */
-
+/*
+    Primer contrato
+    LJFR
+*/
 contract Storage {
 
-    uint256 number; // uint256 = uint
+    uint256 number; //uint256 = uint 
 
-   
     function store(uint256 num) public {
         number = num;
     }
